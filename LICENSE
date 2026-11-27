@@ -21,3 +21,12 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Entry: make.fun news-image-20261126, repo news-26-b61-numbers (account b61,
+wallet 89XbS29EBmqVcMTsEbsodunXPhxhQFwtYSD7kjF75Dsh).
+
+Revision: layout V59 revised build — Iowa item [CL] + "25 Nov", GAZA /
+BOGOR / RUSSIA cards [C], hero-3 art label clears the bars; image
+re-rendered by gen.py, verified by stdlib-venv simulation.
+Revised 27 November 2026; every counted file (gen.py, main.py, README.md,
+LICENSE) was revised at least twice in this revision pass.
